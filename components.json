@@ -1,0 +1,18 @@
+{
+    "$schema": "https://shadcn-vue.com/schema.json",
+    "style": "default",
+    "typescript": true,
+    "tailwind": {
+        "config": "",
+        "css": "resources/css/app.css",
+        "baseColor": "slate",
+        "cssVariables": true,
+        "prefix": ""
+    },
+    "aliases": {
+        "components": "@/Shared/Components",
+        "utils": "@/Shared/lib/utils",
+        "ui": "@/Shared/Components/ui",
+        "lib": "@/Shared/lib"
+    }
+}
